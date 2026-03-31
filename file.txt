@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 Hello Practical 4
+=======
+Initial content
+Added new feature
+>>>>>>> d7d822daa88d7e10aa695972282879863838176c
